@@ -4,7 +4,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCviN74LLtZdpWcoBlX9tSPZ1PltVGfWNs",
+  apiKey: "",
   authDomain: "sharenear-6cb50.firebaseapp.com",
   projectId: "sharenear-6cb50",
   storageBucket: "sharenear-6cb50.firebasestorage.app",
